@@ -1,32 +1,37 @@
-![App Brewery Banner](Documentation/AppBreweryBanner.png)
+# Dicee 🎲
 
-# Dicee
+A simple iOS dice game app built using Swift and UIKit.  
+Roll the dice by pressing the button and generate random dice numbers instantly.
 
-## Our Goal
+## About the App
 
-The objective of this tutorial is to introduce you to the core programming concepts that will form the foundation of most of the apps you’ll build in the future. This app will teach you a lot of important programming knowledge, while building a neat dice app.
+Dicee is a fun dice rolling application inspired by classic Las Vegas dice games.  
+The app randomly changes both dice images every time the user taps the roll button.
 
-## What you will create
+This project helped in learning:
 
-We’re going to make a Las Vegas dice app. You can make the die roll at the press of a button or by shaking your phone. With this app in your pocket, you’ll be fully set up to settle any score on the go!
+- Swift basics
+- UIKit
+- IBOutlet & IBAction
+- Arrays in Swift
+- Random number generation
+- Xcode Interface Builder
+
+## Features
+
+- Random dice roll generation
+- Clean and simple UI
+- Interactive button action
+- Built with Swift and UIKit
+
+## App Screenshot
+
+![Dicee Screenshot](Documentation/dicee-demo.png)
+
+## Technologies Used
+
+- Swift
+- UIKit
+- Xcode
 
 
-## What you will learn
-
-* How to clone an existing Xcode project from GitHub.
-* Create an app with behaviour and functionality.
-* Create links between the Interface Builder files and code using IBActions and IBOutlets.
-* Get familiar with the Xcode code editor.
-* * Learn to use comments to annotate code.
-* Understand and use Swift constants and variables.
-* Understand and use collection types such as Swift arrays.
-* Test and debug your app with the Xcode console.
-* Learn about randomisation and how to generate random numbers in Swift.
-
-
-
->This is a companion project to The App Brewery's Complete App Development Bootcamp, check out the full course at [www.appbrewery.co](https://www.appbrewery.co/)
-
-![End Banner](Documentation/readme-end-banner.png)
-
-# Dicee-iOS13
